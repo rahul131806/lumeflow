@@ -1,0 +1,392 @@
+[
+  {
+    "id": 1,
+    "title": "GTA 5",
+    "genre": "Action / Open World",
+    "officialSearch": "https://store.steampowered.com/search/?term=GTA%205"
+  },
+  {
+    "id": 2,
+    "title": "Red Dead Redemption 2",
+    "genre": "Action / Open World",
+    "officialSearch": "https://store.steampowered.com/search/?term=Red%20Dead%20Redemption%202"
+  },
+  {
+    "id": 3,
+    "title": "Cyberpunk 2077",
+    "genre": "RPG / Open World",
+    "officialSearch": "https://store.steampowered.com/search/?term=Cyberpunk%202077"
+  },
+  {
+    "id": 4,
+    "title": "Elden Ring",
+    "genre": "Action RPG",
+    "officialSearch": "https://store.steampowered.com/search/?term=Elden%20Ring"
+  },
+  {
+    "id": 5,
+    "title": "Hogwarts Legacy",
+    "genre": "Action RPG",
+    "officialSearch": "https://store.steampowered.com/search/?term=Hogwarts%20Legacy"
+  },
+  {
+    "id": 6,
+    "title": "God of War",
+    "genre": "Action / Adventure",
+    "officialSearch": "https://store.steampowered.com/search/?term=God%20of%20War"
+  },
+  {
+    "id": 7,
+    "title": "God of War Ragnarök",
+    "genre": "Action / Adventure",
+    "officialSearch": "https://store.steampowered.com/search/?term=God%20of%20War%20Ragnarök"
+  },
+  {
+    "id": 8,
+    "title": "Marvel's Spider-Man Remastered",
+    "genre": "Action / Adventure",
+    "officialSearch": "https://store.steampowered.com/search/?term=Marvel's%20Spider-Man%20Remastered"
+  },
+  {
+    "id": 9,
+    "title": "Marvel's Spider-Man 2",
+    "genre": "Action / Adventure",
+    "officialSearch": "https://store.steampowered.com/search/?term=Marvel's%20Spider-Man%202"
+  },
+  {
+    "id": 10,
+    "title": "Ghost of Tsushima Director's Cut",
+    "genre": "Action / Adventure",
+    "officialSearch": "https://store.steampowered.com/search/?term=Ghost%20of%20Tsushima%20Director's%20Cut"
+  },
+  {
+    "id": 11,
+    "title": "Assassin's Creed Valhalla",
+    "genre": "Action RPG",
+    "officialSearch": "https://store.steampowered.com/search/?term=Assassin's%20Creed%20Valhalla"
+  },
+  {
+    "id": 12,
+    "title": "Assassin's Creed Shadows",
+    "genre": "Action / Adventure",
+    "officialSearch": "https://store.steampowered.com/search/?term=Assassin's%20Creed%20Shadows"
+  },
+  {
+    "id": 13,
+    "title": "The Witcher 3: Wild Hunt",
+    "genre": "RPG",
+    "officialSearch": "https://store.steampowered.com/search/?term=The%20Witcher%203:%20Wild%20Hunt"
+  },
+  {
+    "id": 14,
+    "title": "Horizon Forbidden West",
+    "genre": "Action RPG",
+    "officialSearch": "https://store.steampowered.com/search/?term=Horizon%20Forbidden%20West"
+  },
+  {
+    "id": 15,
+    "title": "Days Gone",
+    "genre": "Action / Survival",
+    "officialSearch": "https://store.steampowered.com/search/?term=Days%20Gone"
+  },
+  {
+    "id": 16,
+    "title": "Call of Duty: Modern Warfare III",
+    "genre": "FPS",
+    "officialSearch": "https://store.steampowered.com/search/?term=Call%20of%20Duty:%20Modern%20Warfare%20III"
+  },
+  {
+    "id": 17,
+    "title": "Call of Duty: Black Ops 6",
+    "genre": "FPS",
+    "officialSearch": "https://store.steampowered.com/search/?term=Call%20of%20Duty:%20Black%20Ops%206"
+  },
+  {
+    "id": 18,
+    "title": "Call of Duty: Black Ops 7",
+    "genre": "FPS",
+    "officialSearch": "https://store.steampowered.com/search/?term=Call%20of%20Duty:%20Black%20Ops%207"
+  },
+  {
+    "id": 19,
+    "title": "Battlefield 2042",
+    "genre": "FPS",
+    "officialSearch": "https://store.steampowered.com/search/?term=Battlefield%202042"
+  },
+  {
+    "id": 20,
+    "title": "Battlefield 6",
+    "genre": "FPS",
+    "officialSearch": "https://store.steampowered.com/search/?term=Battlefield%206"
+  },
+  {
+    "id": 21,
+    "title": "Ready or Not",
+    "genre": "Tactical FPS",
+    "officialSearch": "https://store.steampowered.com/search/?term=Ready%20or%20Not"
+  },
+  {
+    "id": 22,
+    "title": "Escape from Tarkov",
+    "genre": "Extraction Shooter",
+    "officialSearch": "https://store.steampowered.com/search/?term=Escape%20from%20Tarkov"
+  },
+  {
+    "id": 23,
+    "title": "Bodycam",
+    "genre": "Tactical FPS",
+    "officialSearch": "https://store.steampowered.com/search/?term=Bodycam"
+  },
+  {
+    "id": 24,
+    "title": "Insurgency: Sandstorm",
+    "genre": "Tactical FPS",
+    "officialSearch": "https://store.steampowered.com/search/?term=Insurgency:%20Sandstorm"
+  },
+  {
+    "id": 25,
+    "title": "Squad",
+    "genre": "Tactical FPS",
+    "officialSearch": "https://store.steampowered.com/search/?term=Squad"
+  },
+  {
+    "id": 26,
+    "title": "Hunt: Showdown 1896",
+    "genre": "Extraction Shooter",
+    "officialSearch": "https://store.steampowered.com/search/?term=Hunt:%20Showdown%201896"
+  },
+  {
+    "id": 27,
+    "title": "Hell Let Loose",
+    "genre": "FPS",
+    "officialSearch": "https://store.steampowered.com/search/?term=Hell%20Let%20Loose"
+  },
+  {
+    "id": 28,
+    "title": "DOOM Eternal",
+    "genre": "FPS",
+    "officialSearch": "https://store.steampowered.com/search/?term=DOOM%20Eternal"
+  },
+  {
+    "id": 29,
+    "title": "Titanfall 2",
+    "genre": "FPS",
+    "officialSearch": "https://store.steampowered.com/search/?term=Titanfall%202"
+  },
+  {
+    "id": 30,
+    "title": "Metro Exodus",
+    "genre": "FPS / Story",
+    "officialSearch": "https://store.steampowered.com/search/?term=Metro%20Exodus"
+  },
+  {
+    "id": 31,
+    "title": "Forza Horizon 5",
+    "genre": "Racing",
+    "officialSearch": "https://store.steampowered.com/search/?term=Forza%20Horizon%205"
+  },
+  {
+    "id": 32,
+    "title": "Forza Motorsport",
+    "genre": "Racing",
+    "officialSearch": "https://store.steampowered.com/search/?term=Forza%20Motorsport"
+  },
+  {
+    "id": 33,
+    "title": "Need for Speed Unbound",
+    "genre": "Racing",
+    "officialSearch": "https://store.steampowered.com/search/?term=Need%20for%20Speed%20Unbound"
+  },
+  {
+    "id": 34,
+    "title": "Need for Speed Heat",
+    "genre": "Racing",
+    "officialSearch": "https://store.steampowered.com/search/?term=Need%20for%20Speed%20Heat"
+  },
+  {
+    "id": 35,
+    "title": "The Crew Motorfest",
+    "genre": "Racing",
+    "officialSearch": "https://store.steampowered.com/search/?term=The%20Crew%20Motorfest"
+  },
+  {
+    "id": 36,
+    "title": "Assetto Corsa Competizione",
+    "genre": "Racing Simulation",
+    "officialSearch": "https://store.steampowered.com/search/?term=Assetto%20Corsa%20Competizione"
+  },
+  {
+    "id": 37,
+    "title": "F1 25",
+    "genre": "Racing Simulation",
+    "officialSearch": "https://store.steampowered.com/search/?term=F1%2025"
+  },
+  {
+    "id": 38,
+    "title": "BeamNG.drive",
+    "genre": "Driving Simulation",
+    "officialSearch": "https://store.steampowered.com/search/?term=BeamNG.drive"
+  },
+  {
+    "id": 39,
+    "title": "Euro Truck Simulator 2",
+    "genre": "Driving Simulation",
+    "officialSearch": "https://store.steampowered.com/search/?term=Euro%20Truck%20Simulator%202"
+  },
+  {
+    "id": 40,
+    "title": "American Truck Simulator",
+    "genre": "Driving Simulation",
+    "officialSearch": "https://store.steampowered.com/search/?term=American%20Truck%20Simulator"
+  },
+  {
+    "id": 41,
+    "title": "Resident Evil 4 Remake",
+    "genre": "Survival Horror",
+    "officialSearch": "https://store.steampowered.com/search/?term=Resident%20Evil%204%20Remake"
+  },
+  {
+    "id": 42,
+    "title": "Resident Evil Village",
+    "genre": "Survival Horror",
+    "officialSearch": "https://store.steampowered.com/search/?term=Resident%20Evil%20Village"
+  },
+  {
+    "id": 43,
+    "title": "Silent Hill 2 Remake",
+    "genre": "Survival Horror",
+    "officialSearch": "https://store.steampowered.com/search/?term=Silent%20Hill%202%20Remake"
+  },
+  {
+    "id": 44,
+    "title": "The Last of Us Part I",
+    "genre": "Action / Survival",
+    "officialSearch": "https://store.steampowered.com/search/?term=The%20Last%20of%20Us%20Part%20I"
+  },
+  {
+    "id": 45,
+    "title": "Dying Light 2 Stay Human",
+    "genre": "Action / Survival Horror",
+    "officialSearch": "https://store.steampowered.com/search/?term=Dying%20Light%202%20Stay%20Human"
+  },
+  {
+    "id": 46,
+    "title": "Dead Space Remake",
+    "genre": "Survival Horror",
+    "officialSearch": "https://store.steampowered.com/search/?term=Dead%20Space%20Remake"
+  },
+  {
+    "id": 47,
+    "title": "The Outlast Trials",
+    "genre": "Horror / Co-op",
+    "officialSearch": "https://store.steampowered.com/search/?term=The%20Outlast%20Trials"
+  },
+  {
+    "id": 48,
+    "title": "Phasmophobia",
+    "genre": "Horror / Co-op",
+    "officialSearch": "https://store.steampowered.com/search/?term=Phasmophobia"
+  },
+  {
+    "id": 49,
+    "title": "Sons of the Forest",
+    "genre": "Survival Horror",
+    "officialSearch": "https://store.steampowered.com/search/?term=Sons%20of%20the%20Forest"
+  },
+  {
+    "id": 50,
+    "title": "The Forest",
+    "genre": "Survival Horror",
+    "officialSearch": "https://store.steampowered.com/search/?term=The%20Forest"
+  },
+  {
+    "id": 51,
+    "title": "Dead by Daylight",
+    "genre": "Horror / Multiplayer",
+    "officialSearch": "https://store.steampowered.com/search/?term=Dead%20by%20Daylight"
+  },
+  {
+    "id": 52,
+    "title": "ARK: Survival Ascended",
+    "genre": "Survival / Multiplayer",
+    "officialSearch": "https://store.steampowered.com/search/?term=ARK:%20Survival%20Ascended"
+  },
+  {
+    "id": 53,
+    "title": "The Sims 4",
+    "genre": "Life Simulation",
+    "officialSearch": "https://store.steampowered.com/search/?term=The%20Sims%204"
+  },
+  {
+    "id": 54,
+    "title": "Microsoft Flight Simulator 2024",
+    "genre": "Flight Simulation",
+    "officialSearch": "https://store.steampowered.com/search/?term=Microsoft%20Flight%20Simulator%202024"
+  },
+  {
+    "id": 55,
+    "title": "Cities: Skylines II",
+    "genre": "City Builder",
+    "officialSearch": "https://store.steampowered.com/search/?term=Cities:%20Skylines%20II"
+  },
+  {
+    "id": 56,
+    "title": "Planet Zoo",
+    "genre": "Simulation",
+    "officialSearch": "https://store.steampowered.com/search/?term=Planet%20Zoo"
+  },
+  {
+    "id": 57,
+    "title": "Crusader Kings III",
+    "genre": "Strategy / Simulation",
+    "officialSearch": "https://store.steampowered.com/search/?term=Crusader%20Kings%20III"
+  },
+  {
+    "id": 58,
+    "title": "Civilization VII",
+    "genre": "Strategy",
+    "officialSearch": "https://store.steampowered.com/search/?term=Civilization%20VII"
+  },
+  {
+    "id": 59,
+    "title": "Baldur's Gate 3",
+    "genre": "RPG",
+    "officialSearch": "https://store.steampowered.com/search/?term=Baldur's%20Gate%203"
+  },
+  {
+    "id": 60,
+    "title": "Black Myth: Wukong",
+    "genre": "Action RPG",
+    "officialSearch": "https://store.steampowered.com/search/?term=Black%20Myth:%20Wukong"
+  },
+  {
+    "id": 61,
+    "title": "Monster Hunter Wilds",
+    "genre": "Action RPG",
+    "officialSearch": "https://store.steampowered.com/search/?term=Monster%20Hunter%20Wilds"
+  },
+  {
+    "id": 62,
+    "title": "Palworld",
+    "genre": "Survival / Crafting",
+    "officialSearch": "https://store.steampowered.com/search/?term=Palworld"
+  },
+  {
+    "id": 63,
+    "title": "Rust",
+    "genre": "Survival / Multiplayer",
+    "officialSearch": "https://store.steampowered.com/search/?term=Rust"
+  },
+  {
+    "id": 64,
+    "title": "Project Zomboid",
+    "genre": "Survival / Simulation",
+    "officialSearch": "https://store.steampowered.com/search/?term=Project%20Zomboid"
+  },
+  {
+    "id": 65,
+    "title": "Mount & Blade II: Bannerlord",
+    "genre": "Action / Strategy",
+    "officialSearch": "https://store.steampowered.com/search/?term=Mount%20&%20Blade%20II:%20Bannerlord"
+  }
+]
