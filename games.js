@@ -1,11 +1,68 @@
-let games=[],current=null;
-fetch('games.json').then(r=>r.json()).then(d=>{games=d;renderGames();renderFeatured();});
-function card(g){return `<article class="card" onclick="showDetails(${g.id})"><div class="cover">${g.title}</div><div class="card-body"><h3>${g.title}</h3><div class="genre">${g.genre}</div><div class="link">View game details →</div></div></article>`}
-function renderGames(){let q=(document.getElementById('search').value||'').toLowerCase();document.getElementById('games').innerHTML=games.filter(g=>g.title.toLowerCase().includes(q)||g.genre.toLowerCase().includes(q)).map(card).join('');}
-function renderFeatured(){document.getElementById('featured').innerHTML=games.slice(0,6).map(card).join('');}
-function switchPage(id){document.querySelectorAll('.page').forEach(p=>p.classList.remove('active'));document.getElementById(id).classList.add('active');window.scrollTo(0,0)}
-function showHome(){switchPage('home')}
-function showDetails(id){current=games.find(g=>g.id===id);document.getElementById('detailTitle').textContent=current.title;document.getElementById('detailGenre').textContent=current.genre;document.getElementById('detailCover').textContent=current.title;switchPage('details')}
-function goVerify(){switchPage('verification')}
-function openOgads(){sessionStorage.setItem('gameset_return','1');document.getElementById('returnArea').style.display='block';window.open('https://apptrck.org/cl/i/4owq51','_blank');}
-function checkStatus(){document.getElementById('statusText').textContent='Offer completion has not been verified by a server callback. Configure OGAds postback/API first; no download is unlocked by a simple return click.'}
+// Game catalogue. Categories are discovery labels; verify details with each publisher before publishing.
+const GAMES = [
+['Grand Theft Auto V','Action','GTA V','Open-world action-adventure set in a sprawling modern city.'],
+['Red Dead Redemption 2','Adventure','RDR2','An open-world western adventure following an outlaw gang.'],
+['Cyberpunk 2077','RPG','2077','A futuristic open-world role-playing adventure in Night City.'],
+['Elden Ring','Action','ER','A fantasy action RPG set in the vast world of the Lands Between.'],
+['Hogwarts Legacy','Adventure','HL','An open-world action RPG set in the Wizarding World.'],
+['God of War','Action','GOW','A Norse-inspired action adventure following Kratos and Atreus.'],
+['God of War Ragnarök','Action','RAGNARÖK','Continue the Norse saga in an epic action adventure.'],
+["Marvel's Spider-Man Remastered",'Action','SPIDER','Swing through New York in this superhero action adventure.'],
+["Marvel's Spider-Man 2",'Action','SPIDER 2','A superhero action adventure featuring Peter Parker and Miles Morales.'],
+["Ghost of Tsushima Director's Cut",'Adventure','GHOST','Explore feudal Japan in this samurai action adventure.'],
+["Assassin's Creed Valhalla",'Adventure','ACV','An action RPG adventure during the Viking Age.'],
+["Assassin's Creed Shadows",'Adventure','ACS','Explore a new chapter of the Assassin’s Creed series in feudal Japan.'],
+['The Witcher 3: Wild Hunt','RPG','WITCHER','A story-driven open-world fantasy RPG.'],
+['Horizon Forbidden West','Adventure','HFW','Explore a far-future world filled with machines and mysteries.'],
+['Days Gone','Action','DAYS','A survival action adventure across a dangerous open world.'],
+['Call of Duty: Modern Warfare III','Action','MWIII','A first-person military shooter in the Modern Warfare series.'],
+['Call of Duty: Black Ops 6','Action','BO6','A first-person shooter in the Black Ops series.'],
+['Call of Duty: Black Ops 7','Action','BO7','A new entry in the Black Ops first-person shooter series.'],
+['Battlefield 2042','Action','BF2042','A large-scale first-person shooter set in a near-future conflict.'],
+['Battlefield 6','Action','BF6','A modern military first-person shooter from the Battlefield series.'],
+['Ready or Not','Action','RON','A tactical first-person shooter focused on coordinated operations.'],
+['Escape from Tarkov','Action','TARKOV','A hardcore extraction-focused tactical shooter.'],
+['Bodycam','Action','BODYCAM','A multiplayer tactical shooter presented from a bodycam perspective.'],
+['Insurgency: Sandstorm','Action','INSURGENCY','A team-based tactical first-person shooter.'],
+['Squad','Action','SQUAD','A tactical military shooter built around teamwork and communication.'],
+['Hunt: Showdown 1896','Action','HUNT','A competitive extraction shooter in a dark, monster-filled setting.'],
+['Hell Let Loose','Action','HLL','A team-focused World War II first-person shooter.'],
+['DOOM Eternal','Action','DOOM','A fast-paced first-person shooter in the DOOM universe.'],
+['Titanfall 2','Action','TITANFALL','A sci-fi first-person shooter featuring pilots and giant mechs.'],
+['Metro Exodus','Adventure','METRO','A story-driven shooter journey through a post-apocalyptic world.'],
+['Forza Horizon 5','Racing','FH5','An open-world driving adventure set in Mexico.'],
+['Forza Motorsport','Racing','FM','A track-focused motorsport racing experience.'],
+['Need for Speed Unbound','Racing','NFSU','Street racing, custom cars and high-speed pursuits.'],
+['Need for Speed Heat','Racing','NFSH','An open-world street racing game with day and night events.'],
+['The Crew Motorfest','Racing','MOTORFEST','An open-world driving festival set in Hawaii.'],
+['Assetto Corsa Competizione','Racing','ACC','A simulation racing game focused on GT competition.'],
+['F1 25','Racing','F1 25','An official Formula One racing game.'],
+['BeamNG.drive','Simulation','BEAMNG','A vehicle simulation sandbox known for soft-body physics.'],
+['Euro Truck Simulator 2','Simulation','ETS2','Drive trucks and deliver cargo across European roads.'],
+['American Truck Simulator','Simulation','ATS','Drive across highways and cities in the United States.'],
+['Resident Evil 4 Remake','Horror','RE4','A survival horror reimagining of the classic Resident Evil 4.'],
+['Resident Evil Village','Horror','REV','A first-person survival horror adventure.'],
+['Silent Hill 2 Remake','Horror','SH2','A psychological survival horror reimagining.'],
+['The Last of Us Part I','Adventure','TLOU','A story-driven survival adventure in a post-pandemic world.'],
+['Dying Light 2 Stay Human','Action','DL2','An open-world action survival game with parkour and infected threats.'],
+['Dead Space Remake','Horror','DEAD SPACE','A sci-fi survival horror reimagining aboard the USG Ishimura.'],
+['The Outlast Trials','Horror','OUTLAST','A cooperative survival horror experience.'],
+['Phasmophobia','Horror','PHASMO','A cooperative paranormal investigation game.'],
+['Sons of the Forest','Horror','FOREST 2','A survival horror game set on a remote, dangerous island.'],
+['The Forest','Horror','THE FOREST','A survival horror game about surviving in a mysterious forest.'],
+['Dead by Daylight','Horror','DBD','An asymmetric multiplayer horror game.'],
+['ARK: Survival Ascended','Adventure','ARK','A survival adventure among dinosaurs and other creatures.'],
+['The Sims 4','Simulation','SIMS 4','A life simulation game where you create people, homes and stories.'],
+['Microsoft Flight Simulator 2024','Simulation','FLIGHT','A detailed flight simulation experience.'],
+['Cities: Skylines II','Simulation','CITIES II','A city-building simulation focused on planning and management.'],
+['Planet Zoo','Simulation','ZOO','Build and manage a wildlife park in this simulation game.'],
+['Crusader Kings III','Strategy','CK3','A grand strategy role-playing game about dynasties and medieval rule.'],
+['Civilization VII','Strategy','CIV VII','A turn-based strategy game about building a civilisation.'],
+["Baldur's Gate 3",'RPG','BG3','A story-rich fantasy RPG with turn-based tactical combat.'],
+['Black Myth: Wukong','Action','WUKONG','An action RPG inspired by the classic Chinese tale Journey to the West.'],
+['Monster Hunter Wilds','Action','WILDS','Hunt powerful monsters in a living, changing environment.'],
+['Palworld','Adventure','PALWORLD','An open-world survival and creature-collection adventure.'],
+['Rust','Action','RUST','A multiplayer survival game focused on crafting and player interaction.'],
+['Project Zomboid','Simulation','ZOMBOID','A deep isometric survival game set during a zombie apocalypse.'],
+['Mount & Blade II: Bannerlord','Strategy','BANNERLORD','A medieval sandbox combining strategy and action combat.']
+].map((g,i)=>({id:i+1,title:g[0],category:g[1],symbol:g[2],description:g[3],store:`https://store.steampowered.com/search/?term=${encodeURIComponent(g[0])}`}));
